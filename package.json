@@ -1,0 +1,13 @@
+{
+  "name": "crewpay-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CrewPay (AamDhanE) — Full-Stack Onboarding & Payroll Portal",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "migrate": "npm --prefix backend run migrate",
+    "test:backend": "npm --prefix backend test"
+  }
+}
